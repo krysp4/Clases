@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-size: clamp(0.75rem, 4vw, 3rem);
+}
+
+header {
+    background-color: cyan;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.7rem;
+}
+
+header img {
+    height: 1.5rem;
+    width: 1.5rem;
+}
+
+header .dosLogos {
+    display: flex;
+    gap: 0.40rem;
+}
+
+h1, h2, h3, p{
+    color: white;
+    text-align: center;
+}
+
+h1{
+    margin-top: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+body {
+    background-image: url("/img/backgrounds/mobile-bg.webp");
+    background-size: cover;
+}
+
+.juego {
+    text-align: center;
+    padding: 1rem;
+
+}
+
+.juego:hover {
+    cursor: pointer;
+    background-color: rgba(84, 221, 249, 0.3);
+    border-radius: 10px;
+}
+
+.juego p {
+    margin-top: 0.30rem;
+}
+
+.juego img {
+    height: auto;
+    width: 100%;
+}
+
+/* Lista de los juegos */
+.lista {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    grid-template-columns: repeat(3, 33%);
+    margin-left: 0.5rem ;
+    margin-right:0.5rem ;
+}
+
+.juego:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+
+}
+
+footer{
+    background-color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+footer p{
+    color: black;
+}
+
+@media screen and (min-width: 700px) {
+    body {
+        background-image: url("/img/backgrounds/main-bg.jpg");
+    }
+    .lista {
+    grid-template-columns: repeat(5, 20%);
+    }
+    .juego1{
+        grid-column: span 2;
+    }
+}
